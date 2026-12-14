@@ -146,7 +146,7 @@ git -C ~/Library/Rime/plum pull
 
 - `keyboard_layout: default`：在仅保留鼠须管的系统中，固定使用标准 US（ABC）底层键盘布局。
 - `show_notifications_when: always`：始终显示状态通知。
-- `style/*` 与 `preset_color_schemes`：横排候选框（`linear`）、内嵌编码（`inline_preedit: true`）、系统原生浅色/深色配色（`native`）及自定义配色方案备份。
+- `style/*` 与 `preset_color_schemes/+`：横排候选框（`linear`）、内嵌编码（`inline_preedit: true`）、系统原生浅色/深色配色（`native`），以及通过 `/+` 追加合并的 4 套自定义主题（`mac_light`、`mac_dark`、`purity`、`Micosoft`），同时完整保留并可直接引用 `squirrel.yaml` 中的全部内置主题。
 - `app_options/<BundleID>/ascii_mode: true`：以下 15 个应用切入时默认英文模式：
   - Spotlight (`com.apple.Spotlight`)
   - Alfred (`com.runningwithcrayons.Alfred`)
